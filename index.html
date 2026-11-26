@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Atelier Stanika - salon brafittingowy w Cieszynie i Jastrzębiu-Zdroju</title>
+<meta name="description" content="Salon bielizny i brafittingu w Cieszynie i Jastrzębiu-Zdroju. Biustonosze od 60 do 115, miseczki od A do P. Bezpłatna sesja brafittingu i sklep online.">
+<meta name="theme-color" content="#5B378A">
+<link rel="icon" href="img/logo.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-rdzen.woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" imagesrcset="img/salon-800.webp 800w, img/salon-1280.webp 1280w, img/salon-1920.webp 1920w, img/salon-2560.webp 2560w" imagesizes="(max-aspect-ratio: 1/1) 150vh, 100vw" fetchpriority="high">
+<style>
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Fraunces";font-weight:300 800;font-display:swap;src:url(fonts/fraunces-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--fiolet:#5B378A;--fiolet-c:#47297A;--sliwka:#26143D;--szary:#F2F1F5;--tekst:#1F1A27;--tekst2:#4E4759;--linia:#DAD5E3;--naroze:22px;--hdr:72px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tekst);font:400 17px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px);color:var(--fiolet)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+section{padding:clamp(64px,9vw,120px) 0}
+
+/* motyw: rama z logo - wklęsłe narożniki kartusza */
+.rama{-webkit-mask:radial-gradient(circle at 0 0,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) top left,radial-gradient(circle at 100% 0,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) top right,radial-gradient(circle at 0 100%,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) bottom left,radial-gradient(circle at 100% 100%,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) bottom right;-webkit-mask-size:51% 51%;-webkit-mask-repeat:no-repeat;mask:radial-gradient(circle at 0 0,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) top left,radial-gradient(circle at 100% 0,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) top right,radial-gradient(circle at 0 100%,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) bottom left,radial-gradient(circle at 100% 100%,#0000 var(--naroze),#000 calc(var(--naroze) + .5px)) bottom right;mask-size:51% 51%;mask-repeat:no-repeat}
+/* podwójna linia jak pod napisem w logo */
+.podwojna{display:block;height:5px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;width:84px;opacity:.55;margin:22px 0 26px}
+
+.btn{--naroze:9px;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:700 16px/1 Manrope,sans-serif;text-decoration:none;background:var(--fiolet);color:#fff;border:0;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--fiolet-c)}
+.btn.jasny{background:#fff;color:var(--fiolet)}
+.btn.jasny:hover{background:#EFE9F7}
+.btn.obrys{background:rgba(255,255,255,.16);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.btn.obrys:hover{background:rgba(255,255,255,.26)}
+
+/* nagłówek */
+header{position:sticky;top:0;z-index:50;background:#fff;height:var(--hdr);transition:box-shadow .2s}
+header.cien{box-shadow:0 1px 0 var(--linia),0 6px 20px rgba(38,20,61,.06)}
+.hdr{display:flex;align-items:center;justify-content:space-between;height:100%;gap:24px}
+.logo img{height:58px;width:auto}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--tekst)}
+nav a:hover,nav a[aria-current]{color:var(--fiolet)}
+nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--fiolet)}
+.hdr .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer;color:var(--fiolet);padding:0}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px auto;transition:transform .25s,opacity .2s}
+.menu-otwarte .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.menu-otwarte .burger span:nth-child(2){opacity:0}
+.menu-otwarte .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;min-height:calc(100svh - var(--hdr));display:flex;align-items:center;color:#fff;padding:0;overflow:hidden;background:var(--sliwka)}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(38,20,61,.9) 0%,rgba(38,20,61,.72) 34%,rgba(38,20,61,.18) 62%,rgba(38,20,61,0) 80%)}
+.hero .wrap{position:relative;z-index:1;padding:56px 0}
+.hero-tresc{max-width:610px}
+.hero h1{font-size:clamp(36px,4.6vw,62px);font-weight:620}
+.hero h1 small{display:block;font:600 clamp(16px,1.4vw,19px)/1.4 Manrope,sans-serif;letter-spacing:0;margin-top:18px;color:#E6DCF3}
+.hero .lead{font-size:clamp(17px,1.35vw,19px);margin:22px 0 0;color:#F3EEF9;max-width:520px}
+.przyciski{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .info{margin-top:28px;font-size:15px;color:#D9CDEA}
+.hero .info a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+
+/* kategorie */
+.naglowek-sekcji{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}
+.naglowek-sekcji p{max-width:480px;color:var(--tekst2);margin:0}
+.karuzela{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.karuzela::-webkit-scrollbar{display:none}
+.karuzela.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.karuzela>*{scroll-snap-align:start}
+.kat{text-decoration:none;color:inherit;display:block}
+.kat .rama{aspect-ratio:4/5;background:#ECEAF0;overflow:hidden}
+.kat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.kat:hover img{transform:scale(1.03)}
+.kat h3{margin:20px 0 6px;color:var(--fiolet)}
+.kat p{color:var(--tekst2);font-size:15.5px;margin:0}
+.strzalki{display:flex;gap:8px}
+.strzalki button{--naroze:7px;width:48px;height:48px;border:0;background:var(--szary);color:var(--fiolet);font-size:22px;cursor:pointer}
+.strzalki button:hover{background:#E4DFEC}
+
+/* brafitting - mocna sekcja */
+.braf{background:var(--sliwka);color:#EDE6F6}
+.braf-siatka{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.braf blockquote{margin:0;font:500 clamp(28px,3.4vw,44px)/1.18 Fraunces,Georgia,serif;color:#fff}
+.braf .podwojna{color:#C6B2E3}
+.braf h2{color:#fff;font-size:clamp(24px,2.4vw,30px);margin-bottom:12px}
+.braf ul{list-style:none;padding:0;margin:26px 0 34px;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.braf li{padding-left:22px;position:relative;font-size:15.5px;line-height:1.5}
+.braf li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border:1.5px solid #C6B2E3;transform:rotate(45deg)}
+.braf li b{color:#fff;font-weight:700}
+.braf .foto{--naroze:30px}
+.braf .foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:58% 40%}
+
+/* salon */
+.salon{background:var(--szary)}
+.salon-siatka{display:grid;grid-template-columns:5fr 7fr;gap:clamp(36px,5vw,80px);align-items:start;margin-bottom:48px}
+.salon-siatka p{color:var(--tekst2)}
+.galeria{grid-auto-columns:calc((100% - 48px)/3.2)}
+.galeria figure{margin:0}
+.galeria .rama{aspect-ratio:3/2;overflow:hidden}
+.galeria img{width:100%;height:100%;object-fit:cover}
+
+/* o nas */
+.onas-siatka{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,6vw,90px);align-items:center}
+.onas .foto img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.onas p{color:var(--tekst2)}
+.onas ul{padding:0;margin:24px 0 0;list-style:none;border-top:1px solid var(--linia)}
+.onas li{padding:14px 0;border-bottom:1px solid var(--linia);font-size:15.5px}
+.onas li b{color:var(--fiolet)}
+
+/* opinie */
+.opinie{background:var(--szary)}
+.opinie-siatka{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.opinia{--naroze:18px;background:#fff;padding:36px 32px 30px;display:flex;flex-direction:column}
+.opinia p{font:400 19px/1.5 Fraunces,Georgia,serif;color:var(--tekst);flex:1}
+.opinia span{font-weight:700;color:var(--fiolet)}
+
+/* porady */
+.porady-lista{list-style:none;padding:0;margin:36px 0 0;border-top:1px solid var(--linia)}
+.porady-lista a{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--linia);text-decoration:none}
+.porady-lista h3{font-size:clamp(20px,2vw,26px);font-weight:560;transition:color .2s}
+.porady-lista a:hover h3{color:var(--fiolet)}
+.porady-lista span{color:var(--fiolet);font-weight:700;font-size:15px;white-space:nowrap}
+
+/* salony */
+.salony{background:var(--szary)}
+.salony-siatka{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.salon-k{--naroze:20px;background:#fff;display:flex;flex-direction:column}
+.salon-k .dane{padding:34px 34px 28px}
+.salon-k h3{font-size:28px;color:var(--fiolet);margin-bottom:14px}
+.salon-k p{margin:0 0 6px;color:var(--tekst2)}
+.salon-k .tel{display:inline-block;margin:12px 0 4px;font:650 26px/1.2 Fraunces,Georgia,serif;color:var(--tekst);text-decoration:none}
+.salon-k .tel:hover{color:var(--fiolet)}
+.mapa{aspect-ratio:16/9;background:#E7E4EC;margin-top:auto}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+
+/* stopka */
+footer{background:var(--sliwka);color:#D9CDEA;padding:64px 0 30px;font-size:15px}
+.stopka{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
+footer h4{margin:0 0 14px;font:700 15px/1.3 Manrope,sans-serif;color:#fff}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.stopka-dol{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:24px;font-size:14px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+@media (max-width:1080px){
+  nav ul{gap:20px}
+  .karuzela{grid-auto-columns:calc((100% - 24px)/2.3)}
+  .galeria{grid-auto-columns:calc((100% - 24px)/2.2)}
+}
+@media (max-width:900px){
+  :root{--hdr:64px}
+  .logo img{height:46px}
+  .burger{display:block}
+  .hdr>.btn{display:none}
+  nav{position:fixed;inset:var(--hdr) 0 auto 0;background:#fff;border-top:1px solid var(--linia);box-shadow:0 20px 30px rgba(38,20,61,.12);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+  .menu-otwarte nav{opacity:1;visibility:visible;transform:none}
+  nav ul{flex-direction:column;gap:0;padding:8px 20px 20px}
+  nav li a{display:block;padding:15px 0;border-bottom:1px solid var(--linia);font-size:18px}
+  nav a[aria-current]{box-shadow:none;color:var(--fiolet)}
+  nav .btn{display:flex;margin-top:18px}
+  .braf-siatka,.salon-siatka,.onas-siatka,.salony-siatka{grid-template-columns:1fr}
+  .opinie-siatka{grid-template-columns:1fr}
+  .stopka{grid-template-columns:1fr 1fr}
+  .naglowek-sekcji{flex-direction:column;align-items:start;margin-bottom:32px}
+  .strzalki{display:none}
+}
+@media (min-width:901px){nav .btn{display:none}}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 32px)}
+  .hero{align-items:flex-end}
+  .hero picture img{object-position:70% 50%}
+  .hero::after{background:linear-gradient(180deg,rgba(38,20,61,.15) 0%,rgba(38,20,61,.45) 32%,rgba(38,20,61,.88) 62%,rgba(38,20,61,.95) 100%)}
+  .hero .wrap{padding:28px 0 28px}
+  .hero h1{font-size:clamp(31px,8.6vw,38px)}
+  .hero h1 small{margin-top:12px;font-size:15px}
+  .hero .lead{margin-top:14px;font-size:16px}
+  .przyciski{margin-top:24px;gap:10px}
+  .przyciski .btn{flex:1 1 140px;padding:0 14px;min-height:50px}
+  .hero .info{margin-top:18px;font-size:14px}
+  .karuzela{grid-auto-columns:78%;gap:16px}
+  .galeria{grid-auto-columns:86%}
+  .braf ul{grid-template-columns:1fr}
+  .braf .foto{display:none}
+  .salon-siatka,.onas-siatka{gap:0}
+  .onas .foto{margin-bottom:40px}
+  .salon-siatka{margin-bottom:32px}
+  .salon-k .dane{padding:28px 24px 22px}
+  .stopka{gap:28px 20px}
+  .stopka>div:first-child{grid-column:1/-1}
+}
+@media (max-width:640px) and (max-height:700px){
+  .hero h1{font-size:29px}
+  .hero h1 small{margin-top:10px}
+  .hero .lead{margin-top:12px;font-size:15px;line-height:1.5}
+  .hero .info{margin-top:14px}
+}
+</style>
+</head>
+<body>
+<header id="gora">
+  <div class="wrap hdr">
+    <a class="logo" href="./" aria-label="Atelier Stanika - strona główna"><img src="img/logo.webp" alt="Atelier Stanika - salon brafittingowy" width="571" height="437"></a>
+    <nav id="menu" aria-label="Menu główne">
+      <ul>
+        <li><a href="./" aria-current="page">Strona główna</a></li>
+        <li><a href="#kategorie">Sklep online</a></li>
+        <li><a href="#brafitting">Brafitting</a></li>
+        <li><a href="#o-nas">O nas</a></li>
+        <li><a href="#porady">Porady</a></li>
+        <li><a href="#salony">Salony</a></li>
+      </ul>
+      <a class="btn rama" href="#salony">Umów brafitting</a>
+    </nav>
+    <a class="btn rama" href="#salony">Umów brafitting</a>
+    <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <picture>
+    <img src="img/salon-1920.webp" srcset="img/salon-800.webp 800w, img/salon-1280.webp 1280w, img/salon-1920.webp 1920w, img/salon-2560.webp 2560w" sizes="(max-aspect-ratio: 1/1) 150vh, 100vw" width="2560" height="1712" alt="Wnętrze salonu Atelier Stanika w Cieszynie: ściana biustonoszy, sofa i stolik z tulipanami" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="wrap">
+    <div class="hero-tresc">
+      <h1>Bielizna dobrana na miarę
+        <small>Salon brafittingowy w Cieszynie i Jastrzębiu-Zdroju</small></h1>
+      <p class="lead">Już nigdy nie powiesz, że bielizna jest zbyt piękna, by nosić ją codziennie. Biustonosze od 60 do 115, miseczki od A do P, a sesję brafittingu dajemy w prezencie.</p>
+      <div class="przyciski">
+        <a class="btn jasny rama" href="#salony">Odwiedź salon</a>
+        <a class="btn obrys rama" href="#kategorie">Kupuj online</a>
+      </div>
+      <p class="info">Cieszyn <a href="tel:+48799978441">799 978 441</a> &nbsp;·&nbsp; Jastrzębie-Zdrój <a href="tel:+48510877611">510 877 611</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="kategorie">
+  <div class="wrap">
+    <div class="naglowek-sekcji">
+      <div>
+        <h2>Na co dzień i na wyjątkowe chwile</h2>
+        <span class="podwojna" style="color:var(--fiolet);margin-bottom:0"></span>
+      </div>
+      <p>Twój komfort zaczyna się tuż przy skórze. Jeśli wieczorem z ulgą zdejmujesz stanik, bo jest niewygodny, pora na model, w którym się zakochasz.</p>
+      <div class="strzalki" aria-hidden="true"><button class="rama" data-cel="kat-k" data-kier="-1" tabindex="-1">&#8249;</button><button class="rama" data-cel="kat-k" data-kier="1" tabindex="-1">&#8250;</button></div>
+    </div>
+    <div class="karuzela" id="kat-k">
+      <a class="kat" href="#kategorie">
+        <div class="rama"><img src="img/codzienna-480.webp" srcset="img/codzienna-480.webp 480w, img/codzienna-900.webp 900w" sizes="(max-width:640px) 78vw, (max-width:1080px) 42vw, 300px" width="900" height="1125" alt="Biały koronkowy biustonosz na wieszaku" loading="lazy" decoding="async"></div>
+        <h3>Codzienna</h3>
+        <p>Zmień rutynę na miękkość i przyjemność. Komfort, zdrowie i styl każdego dnia.</p>
+      </a>
+      <a class="kat" href="#kategorie">
+        <div class="rama"><img src="img/specjalne-480.webp" srcset="img/specjalne-480.webp 480w, img/specjalne-900.webp 900w" sizes="(max-width:640px) 78vw, (max-width:1080px) 42vw, 300px" width="900" height="1125" alt="Czarny biustonosz bez ramiączek na wieszaku" loading="lazy" decoding="async"></div>
+        <h3>Do zadań specjalnych</h3>
+        <p>Ślubna, bez ramiączek, do sukienek wieczorowych, sportowa, do karmienia, dla Amazonek.</p>
+      </a>
+      <a class="kat" href="#kategorie">
+        <div class="rama"><img src="img/modelujaca-480.webp" srcset="img/modelujaca-480.webp 480w, img/modelujaca-900.webp 900w" sizes="(max-width:640px) 78vw, (max-width:1080px) 42vw, 300px" width="900" height="1125" alt="Białe body na wieszaku" loading="lazy" decoding="async"></div>
+        <h3>Modelująca</h3>
+        <p>Bielizna modelująca i korygująca, dzięki której każda kreacja leży idealnie.</p>
+      </a>
+      <a class="kat" href="#kategorie">
+        <div class="rama"><img src="img/nocna-480.webp" srcset="img/nocna-480.webp 480w, img/nocna-900.webp 900w" sizes="(max-width:640px) 78vw, (max-width:1080px) 42vw, 300px" width="900" height="1125" alt="Czarna koszulka nocna z koronką na wieszaku" loading="lazy" decoding="async"></div>
+        <h3>Nocna</h3>
+        <p>Od wygodnych, bawełnianych piżam po satynowe i jedwabne szlafroczki.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="braf" id="brafitting">
+  <div class="wrap braf-siatka">
+    <div>
+      <blockquote>Dla nas jesteś cudem do odkrycia, a nie problemem do rozwiązania.</blockquote>
+      <span class="podwojna"></span>
+      <h2>Bezpłatna sesja brafittingu</h2>
+      <p>Poświęcimy Ci tyle czasu, ile trzeba, żeby dobrać idealny rozmiar i krój biustonosza. Pokażemy, jak go prawidłowo zakładać, jak układać biust i jak dbać o bieliznę, żeby służyła jak najdłużej. Używamy centymetra, ale ważniejsza od samej miary jest dla nas obserwacja sylwetki. Nie oceniamy.</p>
+      <ul>
+        <li><b>Małe i duże biusty</b>, model, który zdziała cuda</li>
+        <li><b>Kobiety aktywne</b>, fason na każdy sport</li>
+        <li><b>Przed uroczystością</b>, stanik do sukni ślubnej i wieczorowej</li>
+        <li><b>Mamy karmiące</b>, komfort, gdy biust zmienia laktacja</li>
+        <li><b>Asymetria</b>, którą skorygujemy dopasowaniem</li>
+        <li><b>Amazonki</b>, pierwszy i kolejne staniki z kieszonkami</li>
+      </ul>
+      <a class="btn jasny rama" href="#salony">Umów się w salonie</a>
+    </div>
+    <div class="foto rama"><img src="img/czerwien-800.webp" srcset="img/czerwien-800.webp 800w, img/czerwien-1400.webp 1400w" sizes="(max-width:900px) 100vw, 560px" width="1400" height="1213" alt="Czerwony komplet bielizny dobrany do sylwetki" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+
+<section class="salon" id="salon">
+  <div class="wrap">
+    <div class="salon-siatka">
+      <div>
+        <h2>Czas tylko dla Ciebie</h2>
+        <span class="podwojna" style="color:var(--fiolet)"></span>
+      </div>
+      <div>
+        <p>Mamy przestronne, wygodne przymierzalnie. Pod nogami ciepły dywanik, obok mały stolik na okulary, chusteczki do odświeżenia, puf, na którym można odpocząć, i wieszaki na Twoje ubranie. W salonie w Jastrzębiu jest przewijak i kącik dla dzieci.</p>
+        <p>W ofercie mamy szeroki wybór polskich i zagranicznych marek, bieliznę korygującą i nocną, a także bieliznę dla Panów.</p>
+      </div>
+    </div>
+    <div class="karuzela galeria" id="gal-k">
+      <figure><div class="rama"><img src="img/sciana-800.webp" srcset="img/sciana-800.webp 800w, img/sciana-1400.webp 1400w" sizes="(max-width:640px) 86vw, (max-width:1080px) 45vw, 380px" width="1400" height="979" alt="Wieszaki z biustonoszami w salonie" loading="lazy" decoding="async"></div></figure>
+      <figure><div class="rama"><img src="img/stolik-800.webp" srcset="img/stolik-800.webp 800w, img/stolik-1400.webp 1400w" sizes="(max-width:640px) 86vw, (max-width:1080px) 45vw, 380px" width="1400" height="933" alt="Bielizna modelująca na stoliku w salonie" loading="lazy" decoding="async"></div></figure>
+      <figure><div class="rama"><img src="img/nocna-salon-800.webp" srcset="img/nocna-salon-800.webp 800w, img/nocna-salon-1400.webp 1400w" sizes="(max-width:640px) 86vw, (max-width:1080px) 45vw, 380px" width="1400" height="933" alt="Piżamy i koszulki nocne w salonie" loading="lazy" decoding="async"></div></figure>
+      <figure><div class="rama"><img src="img/sportowe-800.webp" srcset="img/sportowe-800.webp 800w, img/sportowe-1400.webp 1400w" sizes="(max-width:640px) 86vw, (max-width:1080px) 45vw, 380px" width="1400" height="873" alt="Biustonosze sportowe ułożone na stole" loading="lazy" decoding="async"></div></figure>
+      <figure><div class="rama"><img src="img/witryna-800.webp" srcset="img/witryna-800.webp 800w, img/witryna-1400.webp 1400w" sizes="(max-width:640px) 86vw, (max-width:1080px) 45vw, 380px" width="1400" height="898" alt="Oświetlona witryna salonu wieczorem" loading="lazy" decoding="async"></div></figure>
+    </div>
+  </div>
+</section>
+
+<section class="onas" id="o-nas">
+  <div class="wrap onas-siatka">
+    <div class="foto rama"><img src="img/wlascicielki-800.webp" srcset="img/wlascicielki-800.webp 800w, img/wlascicielki-1400.webp 1400w" sizes="(max-width:900px) 100vw, 640px" width="1400" height="937" alt="Właścicielki z szyldem Atelier Stanika w salonie" loading="lazy" decoding="async"></div>
+    <div>
+      <h2>Zaczynamy od podstaw</h2>
+      <span class="podwojna" style="color:var(--fiolet)"></span>
+      <p>Kiedy w 2003 roku otwierałyśmy pierwszy salon, miałyśmy bieliznę jednej marki. Szybko zobaczyłyśmy, że każda sylwetka jest inna i nie da się jej wcisnąć w standardowe rozmiary. Dziś stawiamy na szeroki wybór bielizny wysokiej jakości i indywidualne podejście do każdej klientki i klienta.</p>
+      <ul>
+        <li><b>Dyplomy brafittingu</b> potwierdzające naszą wiedzę</li>
+        <li><b>Szkolenia producentów</b> z konstrukcji biustonoszy i tkanin</li>
+        <li><b>Dobór dla nastolatek, mam karmiących, sportsmenek i Amazonek</b></li>
+        <li><b>Warsztat komunikacji empatycznej</b> NVC</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="opinie" id="opinie">
+  <div class="wrap">
+    <h2>Co mówią klientki</h2>
+    <div class="opinie-siatka">
+      <figure class="opinia rama" style="margin:0"><p>Jestem pod wrażeniem, jaka różnica jest w bieliźnie zakupionej u Pań. Nie sądziłam, że mój biust może tak dobrze wyglądać.</p><span>Karolina</span></figure>
+      <figure class="opinia rama" style="margin:0"><p>Piękny asortyment, bardzo dobrej jakości. Panie niezwykle profesjonalne i serdeczne, chętnie dzielą się wiedzą i mądrze doradzają.</p><span>Katarzyna</span></figure>
+      <figure class="opinia rama" style="margin:0"><p>Obsługa za każdym razem na najwyższym poziomie, fachowe pomiary i dobór rozmiaru. Każdy biust znajdzie coś na siebie.</p><span>Mariola</span></figure>
+    </div>
+  </div>
+</section>
+
+<section id="porady">
+  <div class="wrap">
+    <h2>Porady</h2>
+    <ul class="porady-lista">
+      <li><a href="#porady"><h3>Znajdź swój rozmiar. Co mierzyć i jak, by dopasować właściwy stanik</h3><span>Czytaj</span></a></li>
+      <li><a href="#porady"><h3>Zadbaj o zdrowie, wybierając dobrze dobrany biustonosz</h3><span>Czytaj</span></a></li>
+      <li><a href="#porady"><h3>Uniknij najczęstszych błędów przy wyborze stanika</h3><span>Czytaj</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="salony" id="salony">
+  <div class="wrap">
+    <h2>Zapraszamy do salonów</h2>
+    <div class="salony-siatka">
+      <div class="salon-k rama">
+        <div class="dane">
+          <h3>Cieszyn</h3>
+          <p>ul. Mennicza 54, 43-400 Cieszyn</p>
+          <a class="tel" href="tel:+48799978441">799 978 441</a>
+          <p>Pon.-pt. 9:30-17:30, sobota 9:30-13:30</p>
+        </div>
+        <div class="mapa" data-mapa="ul. Mennicza 54, Cieszyn"></div>
+      </div>
+      <div class="salon-k rama">
+        <div class="dane">
+          <h3>Jastrzębie-Zdrój</h3>
+          <p>ul. Harcerska 1B, Jastrzębie-Zdrój</p>
+          <a class="tel" href="tel:+48510877611">510 877 611</a>
+          <p>Pon.-pt. 9:00-19:00, sobota 9:00-14:00</p>
+        </div>
+        <div class="mapa" data-mapa="ul. Harcerska 1B, Jastrzębie-Zdrój"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="stopka">
+      <div>
+        <img src="img/logo-biale.webp" alt="Atelier Stanika" width="571" height="437" style="height:74px;width:auto;margin-bottom:16px" loading="lazy">
+        <p>Salon bielizny i brafittingu w Cieszynie i Jastrzębiu-Zdroju oraz sklep online.</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul><li><a href="#kategorie">Sklep online</a></li><li><a href="#brafitting">Brafitting</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#porady">Porady</a></li></ul>
+      </div>
+      <div>
+        <h4>Informacje</h4>
+        <ul><li><a href="#gora">Regulamin sklepu</a></li><li><a href="#gora">Dostawa, zwroty i reklamacje</a></li><li><a href="#gora">Płatność</a></li><li><a href="#gora">Polityka prywatności</a></li></ul>
+      </div>
+      <div>
+        <h4>Salony</h4>
+        <ul><li>Cieszyn, ul. Mennicza 54<br><a href="tel:+48799978441">799 978 441</a></li><li style="margin-top:12px">Jastrzębie-Zdrój, ul. Harcerska 1B<br><a href="tel:+48510877611">510 877 611</a></li></ul>
+      </div>
+    </div>
+    <div class="stopka-dol">
+      <span>© <span id="rok">2026</span> Atelier Stanika</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=atelierstanika.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script defer src="app.js"></script>
+</body>
+</html>
